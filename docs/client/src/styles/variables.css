@@ -1,0 +1,41 @@
+:root {
+  /* Color — a deliberately electric indigo, not the default Tailwind
+     indigo-600, paired with a near-black navy for contrast sections. */
+  --ink: #12131f;
+  --muted: #5b5d78;
+  --bg: #fafbff;
+  --surface: #ffffff;
+  --indigo: #3d3be0;
+  --indigo-deep: #211f7a;
+  --indigo-soft: #eef0fe;
+  --navy: #10112b;
+  --periwinkle: #8d8cf5;
+  --line: #e4e6f5;
+
+  --status-new-bg: #eef0fe;      --status-new-fg: #3d3be0;
+  --status-contacted-bg: #fff4e0; --status-contacted-fg: #b7791f;
+  --status-closed-bg: #e6f7ec;    --status-closed-fg: #1e824c;
+  --danger-bg: #fdecec;           --danger-fg: #c0362c;
+
+  /* Type — Space Grotesk (display) has a technical, "desk" feel that
+     matches the product name; Inter (body) keeps long text readable. */
+  --font-display: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --font-body: 'Inter', 'Segoe UI', sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --shadow-sm: 0 1px 2px rgba(16, 17, 43, 0.06);
+  --shadow-md: 0 8px 24px rgba(16, 17, 43, 0.08);
+  --shadow-lg: 0 20px 48px rgba(16, 17, 43, 0.14);
+
+  --container-w: 1120px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
